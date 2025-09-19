@@ -1,0 +1,17 @@
+name: base
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - seaborn
+  - matplotlib
+  - pip
+  - pip:
+      - opencv-python-headless
+      - nibabel
